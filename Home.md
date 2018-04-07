@@ -60,3 +60,10 @@ TCHYS = 200
 TCOT = 300
 
 In the above example, the relay will operate in cooling mode, meaning the relay will be closed when the temperature is above the setpoint.  Assume the current temperature is 25 C, the relay will remain closed until the temperature reaches 18 C.  With the hysteresis set at 2 C, the temperature will need to rise to 20 C before the relay will close again.  Also the relay will need to be off (the time it takes the temperature to rise from 18 C to 20 C) at least 5 minute (300 seconds).
+
+All of the control code is located in thermostat.ino.  To reduce cycle load, due to the slow read of the temperature sensors, instead of running every second, the define TEMPERATURECHECK setting determines how often the control code is processed.  By default, TEMPERATURECHECK is set to 10, meaning the temperature is checked every 10 seconds and the control code is processed.
+
+If you find any bugs or suggestions to improve the code, please let me know and I will do my best to implement the changes and fixes.
+
+TODO:
+- Currently only controlled by temperature.  I will be adding control by humidity for sensors that offer humidity as well.  I see this request for greenhouses.

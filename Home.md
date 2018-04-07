@@ -1,6 +1,6 @@
 Welcome to the Sonoff-Tasmota modified as a Standalone Thermostat wiki!
 
-Modified by IceStuff / Paul Butland and based on Hard Thermostat by nambuco / Paulo H F Alves.  Built on Sonoff-Tasmota version 5.12.0 by Theo Arends.  Many thanks to the awesome work completed by Theo Arends and the initial thermostat work completed by Paulo H F Alves.
+Modified by IceStuff / Paul Butland and based on Hard Thermostat by nambuco / Paulo H F Alves.  Built on Sonoff-Tasmota version 5.12.0g by Theo Arends.  Many thanks to the awesome work completed by Theo Arends and the initial thermostat work completed by Paulo H F Alves.
 
 Currently this firmware only works with Sonoff TH models.  Reason being, I only have this model & Sonoff Basic.  The temperature sensor must be on GPIO 14 and will select the first sensor.
 
